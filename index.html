@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Petit Life</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A small stray cat, a harbour town and a year to find a home. A game for iPhone and iPad.">
+<meta property="og:title" content="Petit Life">
+<meta property="og:description" content="A small stray cat, a harbour town and a year to find a home.">
+<meta property="og:image" content="https://setcooki.github.io/petit-life/img/harbour.jpg">
+<meta property="og:url" content="https://setcooki.github.io/petit-life/">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="say">
+    <h1><img src="img/name.png" width="1377" height="335" alt="Petit Life"></h1>
+    <p>A small stray cat, a harbour town, and a whole world to explore. All Petit needs is a home.</p>
+    <!-- When there is a TestFlight or App Store address, make this an <a class="get" href="..."> -->
+    <span class="get">Coming soon to iPhone and iPad</span>
+  </div>
+  <img src="img/harbour.jpg" width="1800" height="1000" alt="Petit, a black and white cat with big yellow-green eyes, on the wooden boardwalk of the harbour, with a red and white lighthouse behind">
+</header>
+
+<main>
+<section class="band"><div class="in">
+  <h2>Every season changes the town</h2>
+  <div class="seasons">
+    <figure><img src="img/spring.jpg" alt="Petit on green grass by the farm's fence, with a goat behind it"><figcaption><h3>Spring</h3>Visit the farm, ride on a cow's back and keep clear of the goats.</figcaption></figure>
+    <figure><img src="img/summer.jpg" alt="Petit and an orange cat in the sunny market square"><figcaption><h3>Summer</h3>Meet the cats of the town. Some become friends and come along.</figcaption></figure>
+    <figure><img src="img/autumn.jpg" alt="Petit among tall trees in the orange autumn forest"><figcaption><h3>Autumn</h3>Find mice, caves and a warm fire in the forest.</figcaption></figure>
+    <figure><img src="img/winter.jpg" alt="Petit at the foot of a snowy mountain with white fir trees"><figcaption><h3>Winter</h3>Food is hard to find, but there is a snowboard on the mountain.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band stars"><div class="in">
+  <h2>Ten stars to win, in any order</h2>
+  <ul id="stars"></ul>
+</div></section>
+
+<section class="band real"><div class="in pair">
+  <img src="img/petit.jpg" width="800" height="622" alt="The real Petit, a black and white cat">
+  <div>
+    <h2>Petit is a real cat</h2>
+    <p>Petit means small in French. The cat in the game has the same black coat, the same white stripe and the same white socks.</p>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>For parents</h2>
+  <div class="plain">
+    <div><h3>No ads, nothing to buy</h3><p>There are no adverts, no shop and no account to make.</p></div>
+    <div><h3>No data collected</h3><p>The game works offline and its save stays on the device. <a href="privacy.html">Read the privacy page</a></p></div>
+    <div><h3>Kind to its players</h3><p>Made with players of 10 to 12 in mind. Dangers give a warning first, and nobody is shown hurt.</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="in">
+  <img src="img/icon.png" width="48" height="48" alt="">
+  <span>Petit Life</span>
+  <a href="privacy.html">Privacy</a>
+  <span>Contact: <a href="mailto:set@cooki.me">set@cooki.me</a></span>
+</div></footer>
+
+<script>
+{
+const stars = [
+  ["The snow peak", "Climb to the cross at the top, through wind and snow."],
+  ["The old drain", "Run and jump through the dark, and out the other end."],
+  ["The gnome king", "Knock the crown off his head, deep under the allotments."],
+  ["The pirates' island", "Dig up the treasure on an island that is not always there."],
+  ["The maize maze", "Bring out the golden cob before the farm dog finds you."],
+  ["The reef", "Sail over the coral to the chest on its islet."],
+  ["The snowboard run", "Ride down through the flags. Only in winter."],
+  ["The sky race", "Fly a racing gull through every hoop over the sea."],
+  ["The mine ride", "Hold on to the cart until the end of the line."],
+  ["The fish stall", "Give everyone the fish they want."]
+];
+const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.5 7.1.9-5.2 4.9 1.3 7.1L12 17.7l-6.3 3.5L7 14.1 1.8 9.2l7.1-.9z" stroke="#ffc94d" stroke-width="1.5" stroke-linejoin="round"/></svg>';
+document.getElementById('stars').innerHTML = stars.map(([n, t]) => `<li>${star}<span><b>${n}</b>${t}</span></li>`).join('');
+}
+</script>
+</body>
+</html>

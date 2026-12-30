@@ -1,0 +1,55 @@
+*{box-sizing:border-box;min-width:0}
+:root{color-scheme:light;--night:#23264a;--cream:#fff6e6;--pink:#f4a6b4;--rose:#ffdfe3;--sky:#8bcfff;--wood:#a9695a}
+body{margin:0;background:var(--cream);color:var(--night);font:17px/1.6 ui-rounded,"SF Pro Rounded","Nunito","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0;text-wrap:balance;font-weight:800}
+h2{font-size:clamp(30px,4.4vw,46px)}
+h3{font-size:21px}
+p{margin:0;max-width:62ch}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--night);outline-offset:3px;border-radius:6px}
+img{display:block;max-width:100%;height:auto}
+.band{padding:clamp(44px,7vw,92px) max(5vw,18px)}
+.in{max-width:1180px;margin:auto;display:grid;gap:clamp(24px,3.4vw,44px)}
+
+.top{position:relative;background:var(--sky)}
+.top>img{width:100%;height:min(56vw,88vh);object-fit:cover;object-position:28% 62%}
+.say{position:absolute;top:clamp(18px,2.6vw,52px);right:max(5vw,18px);width:min(43%,560px);display:grid;gap:14px;justify-items:start}
+.say h1{margin:0;width:100%}
+.say h1 img{width:100%}
+.say p{font-size:clamp(16px,1.5vw,21px);line-height:1.45;font-weight:600}
+.get{display:inline-block;background:var(--night);color:var(--cream);font-weight:700;padding:13px 24px;border-radius:999px}
+
+.seasons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,36px)}
+figure{margin:0;display:grid;gap:12px;align-content:start}
+figure img{width:100%;aspect-ratio:5/3;object-fit:cover;border-radius:22px}
+figcaption{display:grid;gap:4px}
+
+.stars{background:var(--night);color:var(--cream)}
+.stars ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.stars li{display:grid;grid-template-columns:30px 1fr;gap:14px;padding:15px 0;border-top:1px solid #4a4e7d;line-height:1.4}
+.stars svg{width:30px;height:30px;fill:#ffc94d}
+.stars b{display:block;font-size:19px}
+
+.real{background:var(--rose)}
+.pair{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:center}
+.pair img{border-radius:28px;width:100%}
+.pair div{display:grid;gap:18px}
+.plain{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.plain div{display:grid;gap:6px;align-content:start}
+
+footer{background:var(--wood);color:#fff;padding:34px max(5vw,18px)}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+footer img{width:48px;border-radius:12px}
+footer a{padding:10px 0}
+
+.page{max-width:760px;margin:auto;padding:clamp(28px,6vw,72px) 18px;display:grid;gap:18px}
+.page h1{font-size:clamp(32px,5vw,46px)}
+.page h2{font-size:23px;margin-top:14px}
+.page .home img{width:210px}
+
+@media(max-width:760px){
+.top>img{height:74vw;object-position:20% 60%}
+.say{position:static;width:auto;padding:26px 18px 6px;justify-items:center;text-align:center}
+.say h1 img{max-width:420px;margin:auto}
+.seasons,.stars ul,.pair,.plain{grid-template-columns:minmax(0,1fr)}
+}
