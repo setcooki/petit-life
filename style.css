@@ -12,12 +12,21 @@ img{display:block;max-width:100%;height:auto}
 .in{max-width:1180px;margin:auto;display:grid;gap:clamp(24px,3.4vw,44px)}
 
 .top{position:relative;background:var(--sky)}
-.top>img{width:100%;height:min(56vw,88vh);object-fit:cover;object-position:28% 62%}
-.say{position:absolute;top:clamp(18px,2.6vw,52px);right:max(5vw,18px);width:min(43%,560px);display:grid;gap:14px;justify-items:start}
+.top>img{width:100%;height:clamp(0px,55.6vw,1080px);object-fit:cover;object-position:50% 58%}
+.stage{position:absolute;inset:0;width:min(1180px,90vw);margin:auto;display:grid;justify-items:end;align-items:center}
+.say{width:min(50%,560px);display:grid;gap:14px;justify-items:start}
 .say h1{margin:0;width:100%}
 .say h1 img{width:100%}
 .say p{font-size:clamp(16px,1.5vw,21px);line-height:1.45;font-weight:600}
-.get{display:inline-block;background:var(--night);color:var(--cream);font-weight:700;padding:13px 24px;border-radius:999px}
+.get{display:inline-block;background:var(--night);color:var(--cream);font-weight:700;padding:13px 24px;border-radius:999px;text-decoration:none}
+.get[href]:hover{background:#363a6b}
+.ways{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center}
+.soon{font-weight:700;background:var(--cream);padding:13px 20px;border-radius:999px}
+.install{background:var(--sky)}
+.steps{list-style:none;counter-reset:n;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.steps li{counter-increment:n}
+.steps b{display:block;font-size:21px}
+.steps b::before{content:counter(n) ". "}
 
 .say video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:20px;border:4px solid var(--cream);background:var(--night)}
 .shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
@@ -52,9 +61,11 @@ footer a{padding:10px 0}
 .page .home img{width:210px}
 
 @media(max-width:760px){
-.top>img{height:74vw;object-position:20% 60%}
+.top>img{height:80vw;object-position:9% 100%}
+.stage{position:static;width:auto;display:block}
 .shots{grid-template-columns:minmax(0,1fr)}
-.say{position:static;width:auto;padding:26px 18px 14px;justify-items:center;text-align:center}
+.say{width:auto;padding:26px 18px 14px;justify-items:center;text-align:center}
 .say h1 img{max-width:420px;margin:auto}
-.seasons,.stars ul,.pair,.plain{grid-template-columns:minmax(0,1fr)}
+.ways{justify-content:center}
+.seasons,.stars ul,.pair,.plain,.steps{grid-template-columns:minmax(0,1fr)}
 }
